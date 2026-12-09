@@ -1,0 +1,669 @@
+{
+  "config": {
+    "argv": [
+      "C:\\laragon\\bin\\nodejs\\node-v24.22.3-win-x64\\node.exe",
+      "C:\\Users\\LENOVO\\Documents\\calidad-web\\node_modules\\@playwright\\test\\cli.js",
+      "test"
+    ],
+    "configFile": "C:\\Users\\LENOVO\\Documents\\calidad-web\\playwright.config.js",
+    "rootDir": "C:/Users/LENOVO/Documents/calidad-web/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/LENOVO/Documents/calidad-web/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/LENOVO/Documents/calidad-web/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\LENOVO\\Documents\\calidad-web\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "C:\\Users\\LENOVO\\Documents\\calidad-web\\tests",
+        "snapshotDir": "C:\\Users\\LENOVO\\Documents\\calidad-web\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "screenshot": "on",
+          "trace": "on"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/resultados.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 8,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "sitio.spec.js",
+      "file": "sitio.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Sitio One Page IESTP Jorge Basadre",
+          "file": "sitio.spec.js",
+          "line": 7,
+          "column": 6,
+          "specs": [
+            {
+              "title": "E2E-01 la pagina carga con titulo y un unico H1",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9271,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T20:34:15.250Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\LENOVO\\Documents\\calidad-web\\test-results\\sitio-Sitio-One-Page-IESTP-d4ed9-ga-con-titulo-y-un-unico-H1\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\LENOVO\\Documents\\calidad-web\\test-results\\sitio-Sitio-One-Page-IESTP-d4ed9-ga-con-titulo-y-un-unico-H1\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "24dfe47999947ae3867e-d53d324c36cb147bc87c",
+              "file": "sitio.spec.js",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "E2E-02 el menu lleva a la seccion programas",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 12034,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T20:34:25.451Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\LENOVO\\Documents\\calidad-web\\test-results\\sitio-Sitio-One-Page-IESTP-e6232-leva-a-la-seccion-programas\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\LENOVO\\Documents\\calidad-web\\test-results\\sitio-Sitio-One-Page-IESTP-e6232-leva-a-la-seccion-programas\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "24dfe47999947ae3867e-8f35f422c9d7c498256c",
+              "file": "sitio.spec.js",
+              "line": 24,
+              "column": 5
+            },
+            {
+              "title": "E2E-03 el menu lleva a la seccion nosotros",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 12653,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T20:34:37.910Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\LENOVO\\Documents\\calidad-web\\test-results\\sitio-Sitio-One-Page-IESTP-e5c74-lleva-a-la-seccion-nosotros\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\LENOVO\\Documents\\calidad-web\\test-results\\sitio-Sitio-One-Page-IESTP-e5c74-lleva-a-la-seccion-nosotros\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "24dfe47999947ae3867e-5914f73276fabfa14096",
+              "file": "sitio.spec.js",
+              "line": 24,
+              "column": 5
+            },
+            {
+              "title": "E2E-04 el menu lleva a la seccion contacto",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9394,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T20:34:51.104Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\LENOVO\\Documents\\calidad-web\\test-results\\sitio-Sitio-One-Page-IESTP-79887-lleva-a-la-seccion-contacto\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\LENOVO\\Documents\\calidad-web\\test-results\\sitio-Sitio-One-Page-IESTP-79887-lleva-a-la-seccion-contacto\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "24dfe47999947ae3867e-ff6bc658b00a95cd30ba",
+              "file": "sitio.spec.js",
+              "line": 24,
+              "column": 5
+            },
+            {
+              "title": "E2E-05 el menu lleva a la seccion ubicacion",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10053,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T20:35:01.004Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\LENOVO\\Documents\\calidad-web\\test-results\\sitio-Sitio-One-Page-IESTP-2c884-leva-a-la-seccion-ubicacion\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\LENOVO\\Documents\\calidad-web\\test-results\\sitio-Sitio-One-Page-IESTP-2c884-leva-a-la-seccion-ubicacion\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "24dfe47999947ae3867e-4d88114c60aaab1d0d1e",
+              "file": "sitio.spec.js",
+              "line": 24,
+              "column": 5
+            },
+            {
+              "title": "E2E-06 el menu lleva a la seccion noticias",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7845,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T20:35:11.583Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\LENOVO\\Documents\\calidad-web\\test-results\\sitio-Sitio-One-Page-IESTP-fe273-lleva-a-la-seccion-noticias\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\LENOVO\\Documents\\calidad-web\\test-results\\sitio-Sitio-One-Page-IESTP-fe273-lleva-a-la-seccion-noticias\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "24dfe47999947ae3867e-d505950381128a1e732a",
+              "file": "sitio.spec.js",
+              "line": 24,
+              "column": 5
+            },
+            {
+              "title": "E2E-07 se muestran los cinco programas de estudio",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 8658,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T20:35:20.005Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\LENOVO\\Documents\\calidad-web\\test-results\\sitio-Sitio-One-Page-IESTP-933db--cinco-programas-de-estudio\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\LENOVO\\Documents\\calidad-web\\test-results\\sitio-Sitio-One-Page-IESTP-933db--cinco-programas-de-estudio\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "24dfe47999947ae3867e-26326ab9a6d4a7c5163f",
+              "file": "sitio.spec.js",
+              "line": 31,
+              "column": 3
+            },
+            {
+              "title": "E2E-08 el formulario de contacto se puede completar",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 8743,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T20:35:29.083Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\LENOVO\\Documents\\calidad-web\\test-results\\sitio-Sitio-One-Page-IESTP-e3941-contacto-se-puede-completar\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\LENOVO\\Documents\\calidad-web\\test-results\\sitio-Sitio-One-Page-IESTP-e3941-contacto-se-puede-completar\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "24dfe47999947ae3867e-ae049f1f7d6e60167d4e",
+              "file": "sitio.spec.js",
+              "line": 36,
+              "column": 3
+            },
+            {
+              "title": "E2E-09 no quedan textos de relleno en la pagina",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 8137,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: not \u001b[32m/Escribe aquí|Fecha de la noticia|tuinstituto|\\(054\\) 000 000|\\[puedes añadir|\\[Nombre/\u001b[39m\nReceived string:      \u001b[31m\"IESTP Jorge Basadre\u001b[39m\n\u001b[31mInicio\u001b[39m\n\u001b[31mProgramas de estudio\u001b[39m\n\u001b[31mNosotros\u001b[39m\n\u001b[31mContacto\u001b[39m\n\u001b[31mUbicación\u001b[39m\n\u001b[31mNoticias\u001b[39m\n\u001b[31mFormamos profesionales técnicos para Islay y el sur del Perú\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mConoce nuestros programas de estudio y da el primer paso hacia tu carrera.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mVer programas de estudio\u001b[39m\n\u001b[31mEscríbenos\u001b[39m\n\u001b[31mProgramas de estudio\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mCarreras técnicas pensadas para el mercado laboral de la región.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mAdministración de Plataformas y Servicios Web\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mAprende a instalar, administrar y mantener sitios web, servidores y servicios en línea.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mConocer el programa\u001b[39m\n\u001b[31mContabilidad\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mFormación en registro contable, tributación y gestión financiera para empresas y negocios.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mConocer el programa\u001b[39m\n\u001b[31mElectrónica Industrial\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mMantenimiento, automatización y control de equipos electrónicos e instalaciones industriales.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mConocer el programa\u001b[39m\n\u001b[31mEnfermería Técnica\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mFormación en cuidados básicos de salud, primeros auxilios y atención al paciente en centros de salud.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mConocer el programa\u001b[39m\n\u001b[31mMecatrónica\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mIntegra mecánica, electrónica y control para operar, mantener y automatizar maquinaria y procesos.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mConocer el programa\u001b[39m\n\u001b[31mNosotros\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mEl Instituto de Educación Superior Tecnológico Público Jorge Basadre es el alma máter de la educación superior en la provincia de Islay.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mCombinamos práctica, tecnología y trabajo con la comunidad para que cada estudiante salga preparado para trabajar.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31m43\u001b[39m\n\u001b[31maños de historia\u001b[39m\n\u001b[31m5\u001b[39m\n\u001b[31mprogramas de estudio\u001b[39m\n\u001b[31mMisión\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31m\u001b[7mEscribe aquí\u001b[27m la misión institucional.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mVisión\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mEscribe aquí la visión institucional.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mContacto\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mEscríbenos y te responderemos lo antes posible.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mTeléfono\u001b[39m\n\u001b[31m(054) 000 000\u001b[39m\n\u001b[31mCorreo\u001b[39m\n\u001b[31mcorreo@tuinstituto.edu.pe\u001b[39m\n\u001b[31mHorario de atención\u001b[39m\n\u001b[31mLunes a viernes, 8:00 a. m. a 5:00 p. m.\u001b[39m\n\u001b[31mEscribir por WhatsApp\u001b[39m\n\u001b[31mNombre\u001b[39m\n\u001b[31mTu correo\u001b[39m\n\u001b[31mMensaje\u001b[39m\n\u001b[31m Enviar mensaje\u001b[39m\n\u001b[31mUbicación\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mVisítanos en nuestra sede.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mDirección: escribe aquí la dirección exacta, Mollendo, Islay, Arequipa.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mNoticias\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mLo último que pasa en el instituto.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mFecha de la noticia\u001b[39m\n\u001b[31mCelebramos el 43 aniversario institucional\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mCelebramos un nuevo aniversario del Instituto Superior Jorge Basadre: Historia, vocación y futuro Cada aniversario es una oportunidad para detenernos a mirar el camino recorrido, valorar el esfuerzo de quienes construyeron los cimientos de nuestra institución y reafirmar el compromiso con las nuevas generaciones de profesionales. Hoy, toda la familia basadrina celebra con orgullo un año más de vida institucional al servicio de la educación superior tecnológica. Nuestros inicios y legado El Instituto Superior Jorge Basadre nació con una misión clara: brindar educación técnica y profesional de calidad, accesible y orientada a las verdaderas necesidades productivas y sociales de nuestra región. Inspirados en el ejemplo y el legado del ilustre historiador peruano Dr. Jorge Basadre Grohmann, nuestra casa de estudios adoptó desde sus primeros días valores fundamentales como la perseverancia, el rigor académico, la identidad y el compromiso con el desarrollo del país. Lo que comenzó como un proyecto educativo lleno de sueños y retos, hoy se ha consolidado como un referente de formación superior en la provincia [puedes añadir aquí: de Islay / Mollendo], viendo pasar por sus aulas a cientos de jóvenes que hoy destacan en el ámbito laboral y empresarial. Evolución e innovación académica A lo largo de estas décadas, el instituto ha sabido adaptarse a los cambios tecnológicos y a las exigencias del mercado moderno. Desde la modernización de nuestros laboratorios y talleres hasta la actualización constante de nuestras carreras profesionales —como Administración de Plataformas y Servicios Web y nuestras demás especialidades técnicas—, cada paso ha estado enfocado en preparar estudiantes competentes, creativos y listos para liderar la transformación digital y productiva. Más que una institución, una comunidad La verdadera historia del Instituto Jorge Basadre no se mide solo en años o infraestructura, sino en su gente: Nuestros docentes, que comparten no solo conocimientos, sino experiencia y vocación de servicio. El personal administrativo y directivo, cuyo trabajo diario sostiene el crecimiento institucional. Nuestros estudiantes y egresados, quienes con su talento, proyectos y esfuerzo llevan en alto el nombre de nuestra institución en cada espacio donde se desenvuelven. Mirando hacia el futuro En este nuevo aniversario, celebramos nuestro pasado con gratitud y miramos el futuro con entusiasmo. Seguimos apostando por la innovación, la práctica profesional y la formación integral de ciudadanos capaces de transformar su entorno. ¡Feliz aniversario, querido Instituto Superior Jorge Basadre! Que sigan los éxitos, el aprendizaje y el orgullo de ser basadrinos..\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mFecha de la noticia\u001b[39m\n\u001b[31mReinado de la institucion\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mComo parte de las actividades centrales por el aniversario del Instituto Superior Jorge Basadre, estudiantes, docentes y personal administrativo se reunieron para disfrutar de una de las jornadas más esperadas del calendario festivo: el certamen de Miss y Mister Basadrino 2026. Representantes de los distintos programas de estudio y ciclos académicos subieron a la pasarela demostrando no solo porte y carisma, sino también identidad institucional, talento artístico y compromiso con su formación profesional. Durante la gala, las candidatas y los candidatos realizaron presentaciones en traje típico, traje casual y traje de gala, además de responder la ronda de preguntas frente al jurado calificador. Las barras de cada especialidad pusieron el marco musical y el entusiasmo durante toda la jornada, reflejando el compañerismo y la unión que caracterizan a nuestra casa de estudios. Tras una reñida deliberación del jurado, se coronó como nuevos soberanos de nuestra institución a: Miss Jorge Basadre 2026: [Nombre de la estudiante y carrera] Mister Jorge Basadre 2026: [Nombre del estudiante y carrera] Miss Simpatía / Talento: [Opcional: Nombre de la estudiante] La dirección del instituto y la comisión organizadora felicitaron a todos los participantes por su dedicación y espíritu deportivo, destacando que estos espacios fortalecen la integración estudiantil y el orgullo de pertenecer a la familia basadrina.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mFecha de la noticia\u001b[39m\n\u001b[31mFuturo Licenciamiento de la institucion\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mEl Instituto Superior Jorge Basadre continúa trabajando de manera sostenida y planificada en uno de sus objetivos institucionales más importantes: alcanzar el licenciamiento institucional, un hito que garantizará estándares superiores de calidad educativa para nuestros actuales y futuros estudiantes. Como parte de esta hoja de ruta, la gestión directiva, junto a la plana docente y el equipo administrativo, viene impulsando acciones clave orientadas al cumplimiento de las Condiciones Básicas de Calidad (CBC) establecidas por el Ministerio de Educación. Entre los principales ejes de trabajo destacan: Modernización académica y curricular: Actualización permanente de los planes de estudio para responder a las demandas reales del mercado laboral y la transformación digital. Equipamiento e infraestructura: Implementación y mejora de laboratorios, aulas y espacios tecnológicos que potencian la formación práctica en cada programa de estudios. Fortalecimiento docente y gestión institucional: Capacitación continua de nuestros profesionales y optimización de los procesos académicos y administrativos en beneficio del estudiante. El camino hacia el licenciamiento no solo representa un requisito normativo, sino la consolidación de nuestro compromiso con el desarrollo profesional de los jóvenes de nuestra provincia y región, asegurando títulos técnicos respaldados por una formación sólida, moderna y competitiva. Desde el Instituto Superior Jorge Basadre agradecemos el esfuerzo conjunto de docentes, estudiantes, egresados y aliados estratégicos que forman parte de este proceso de mejora continua. ¡Seguimos avanzando juntos hacia una educación tecnológica de primer nivel!\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31m© 2026 IESTP Jorge Basadre. Todos los derechos reservados.\"\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: not \u001b[32m/Escribe aquí|Fecha de la noticia|tuinstituto|\\(054\\) 000 000|\\[puedes añadir|\\[Nombre/\u001b[39m\nReceived string:      \u001b[31m\"IESTP Jorge Basadre\u001b[39m\n\u001b[31mInicio\u001b[39m\n\u001b[31mProgramas de estudio\u001b[39m\n\u001b[31mNosotros\u001b[39m\n\u001b[31mContacto\u001b[39m\n\u001b[31mUbicación\u001b[39m\n\u001b[31mNoticias\u001b[39m\n\u001b[31mFormamos profesionales técnicos para Islay y el sur del Perú\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mConoce nuestros programas de estudio y da el primer paso hacia tu carrera.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mVer programas de estudio\u001b[39m\n\u001b[31mEscríbenos\u001b[39m\n\u001b[31mProgramas de estudio\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mCarreras técnicas pensadas para el mercado laboral de la región.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mAdministración de Plataformas y Servicios Web\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mAprende a instalar, administrar y mantener sitios web, servidores y servicios en línea.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mConocer el programa\u001b[39m\n\u001b[31mContabilidad\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mFormación en registro contable, tributación y gestión financiera para empresas y negocios.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mConocer el programa\u001b[39m\n\u001b[31mElectrónica Industrial\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mMantenimiento, automatización y control de equipos electrónicos e instalaciones industriales.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mConocer el programa\u001b[39m\n\u001b[31mEnfermería Técnica\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mFormación en cuidados básicos de salud, primeros auxilios y atención al paciente en centros de salud.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mConocer el programa\u001b[39m\n\u001b[31mMecatrónica\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mIntegra mecánica, electrónica y control para operar, mantener y automatizar maquinaria y procesos.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mConocer el programa\u001b[39m\n\u001b[31mNosotros\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mEl Instituto de Educación Superior Tecnológico Público Jorge Basadre es el alma máter de la educación superior en la provincia de Islay.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mCombinamos práctica, tecnología y trabajo con la comunidad para que cada estudiante salga preparado para trabajar.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31m43\u001b[39m\n\u001b[31maños de historia\u001b[39m\n\u001b[31m5\u001b[39m\n\u001b[31mprogramas de estudio\u001b[39m\n\u001b[31mMisión\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31m\u001b[7mEscribe aquí\u001b[27m la misión institucional.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mVisión\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mEscribe aquí la visión institucional.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mContacto\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mEscríbenos y te responderemos lo antes posible.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mTeléfono\u001b[39m\n\u001b[31m(054) 000 000\u001b[39m\n\u001b[31mCorreo\u001b[39m\n\u001b[31mcorreo@tuinstituto.edu.pe\u001b[39m\n\u001b[31mHorario de atención\u001b[39m\n\u001b[31mLunes a viernes, 8:00 a. m. a 5:00 p. m.\u001b[39m\n\u001b[31mEscribir por WhatsApp\u001b[39m\n\u001b[31mNombre\u001b[39m\n\u001b[31mTu correo\u001b[39m\n\u001b[31mMensaje\u001b[39m\n\u001b[31m Enviar mensaje\u001b[39m\n\u001b[31mUbicación\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mVisítanos en nuestra sede.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mDirección: escribe aquí la dirección exacta, Mollendo, Islay, Arequipa.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mNoticias\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mLo último que pasa en el instituto.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mFecha de la noticia\u001b[39m\n\u001b[31mCelebramos el 43 aniversario institucional\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mCelebramos un nuevo aniversario del Instituto Superior Jorge Basadre: Historia, vocación y futuro Cada aniversario es una oportunidad para detenernos a mirar el camino recorrido, valorar el esfuerzo de quienes construyeron los cimientos de nuestra institución y reafirmar el compromiso con las nuevas generaciones de profesionales. Hoy, toda la familia basadrina celebra con orgullo un año más de vida institucional al servicio de la educación superior tecnológica. Nuestros inicios y legado El Instituto Superior Jorge Basadre nació con una misión clara: brindar educación técnica y profesional de calidad, accesible y orientada a las verdaderas necesidades productivas y sociales de nuestra región. Inspirados en el ejemplo y el legado del ilustre historiador peruano Dr. Jorge Basadre Grohmann, nuestra casa de estudios adoptó desde sus primeros días valores fundamentales como la perseverancia, el rigor académico, la identidad y el compromiso con el desarrollo del país. Lo que comenzó como un proyecto educativo lleno de sueños y retos, hoy se ha consolidado como un referente de formación superior en la provincia [puedes añadir aquí: de Islay / Mollendo], viendo pasar por sus aulas a cientos de jóvenes que hoy destacan en el ámbito laboral y empresarial. Evolución e innovación académica A lo largo de estas décadas, el instituto ha sabido adaptarse a los cambios tecnológicos y a las exigencias del mercado moderno. Desde la modernización de nuestros laboratorios y talleres hasta la actualización constante de nuestras carreras profesionales —como Administración de Plataformas y Servicios Web y nuestras demás especialidades técnicas—, cada paso ha estado enfocado en preparar estudiantes competentes, creativos y listos para liderar la transformación digital y productiva. Más que una institución, una comunidad La verdadera historia del Instituto Jorge Basadre no se mide solo en años o infraestructura, sino en su gente: Nuestros docentes, que comparten no solo conocimientos, sino experiencia y vocación de servicio. El personal administrativo y directivo, cuyo trabajo diario sostiene el crecimiento institucional. Nuestros estudiantes y egresados, quienes con su talento, proyectos y esfuerzo llevan en alto el nombre de nuestra institución en cada espacio donde se desenvuelven. Mirando hacia el futuro En este nuevo aniversario, celebramos nuestro pasado con gratitud y miramos el futuro con entusiasmo. Seguimos apostando por la innovación, la práctica profesional y la formación integral de ciudadanos capaces de transformar su entorno. ¡Feliz aniversario, querido Instituto Superior Jorge Basadre! Que sigan los éxitos, el aprendizaje y el orgullo de ser basadrinos..\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mFecha de la noticia\u001b[39m\n\u001b[31mReinado de la institucion\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mComo parte de las actividades centrales por el aniversario del Instituto Superior Jorge Basadre, estudiantes, docentes y personal administrativo se reunieron para disfrutar de una de las jornadas más esperadas del calendario festivo: el certamen de Miss y Mister Basadrino 2026. Representantes de los distintos programas de estudio y ciclos académicos subieron a la pasarela demostrando no solo porte y carisma, sino también identidad institucional, talento artístico y compromiso con su formación profesional. Durante la gala, las candidatas y los candidatos realizaron presentaciones en traje típico, traje casual y traje de gala, además de responder la ronda de preguntas frente al jurado calificador. Las barras de cada especialidad pusieron el marco musical y el entusiasmo durante toda la jornada, reflejando el compañerismo y la unión que caracterizan a nuestra casa de estudios. Tras una reñida deliberación del jurado, se coronó como nuevos soberanos de nuestra institución a: Miss Jorge Basadre 2026: [Nombre de la estudiante y carrera] Mister Jorge Basadre 2026: [Nombre del estudiante y carrera] Miss Simpatía / Talento: [Opcional: Nombre de la estudiante] La dirección del instituto y la comisión organizadora felicitaron a todos los participantes por su dedicación y espíritu deportivo, destacando que estos espacios fortalecen la integración estudiantil y el orgullo de pertenecer a la familia basadrina.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mFecha de la noticia\u001b[39m\n\u001b[31mFuturo Licenciamiento de la institucion\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mEl Instituto Superior Jorge Basadre continúa trabajando de manera sostenida y planificada en uno de sus objetivos institucionales más importantes: alcanzar el licenciamiento institucional, un hito que garantizará estándares superiores de calidad educativa para nuestros actuales y futuros estudiantes. Como parte de esta hoja de ruta, la gestión directiva, junto a la plana docente y el equipo administrativo, viene impulsando acciones clave orientadas al cumplimiento de las Condiciones Básicas de Calidad (CBC) establecidas por el Ministerio de Educación. Entre los principales ejes de trabajo destacan: Modernización académica y curricular: Actualización permanente de los planes de estudio para responder a las demandas reales del mercado laboral y la transformación digital. Equipamiento e infraestructura: Implementación y mejora de laboratorios, aulas y espacios tecnológicos que potencian la formación práctica en cada programa de estudios. Fortalecimiento docente y gestión institucional: Capacitación continua de nuestros profesionales y optimización de los procesos académicos y administrativos en beneficio del estudiante. El camino hacia el licenciamiento no solo representa un requisito normativo, sino la consolidación de nuestro compromiso con el desarrollo profesional de los jóvenes de nuestra provincia y región, asegurando títulos técnicos respaldados por una formación sólida, moderna y competitiva. Desde el Instituto Superior Jorge Basadre agradecemos el esfuerzo conjunto de docentes, estudiantes, egresados y aliados estratégicos que forman parte de este proceso de mejora continua. ¡Seguimos avanzando juntos hacia una educación tecnológica de primer nivel!\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31m© 2026 IESTP Jorge Basadre. Todos los derechos reservados.\"\u001b[39m\n    at C:\\Users\\LENOVO\\Documents\\calidad-web\\tests\\sitio.spec.js:47:23",
+                        "location": {
+                          "file": "C:\\Users\\LENOVO\\Documents\\calidad-web\\tests\\sitio.spec.js",
+                          "column": 23,
+                          "line": 47
+                        },
+                        "snippet": " \u001b[90m 45 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 46 |\u001b[39m     \u001b[36mconst\u001b[39m texto \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'body'\u001b[39m)\u001b[33m.\u001b[39minnerText()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 47 |\u001b[39m     expect(texto)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoMatch(\u001b[35m/Escribe aquí|Fecha de la noticia|tuinstituto|\\(054\\) 000 000|\\[puedes añadir|\\[Nombre/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 48 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 49 |\u001b[39m\n \u001b[90m 50 |\u001b[39m   test(\u001b[32m'E2E-10 el menu movil se abre y permite navegar'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ browser }) \u001b[33m=>\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\LENOVO\\Documents\\calidad-web\\tests\\sitio.spec.js",
+                            "column": 23,
+                            "line": 47
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: not \u001b[32m/Escribe aquí|Fecha de la noticia|tuinstituto|\\(054\\) 000 000|\\[puedes añadir|\\[Nombre/\u001b[39m\nReceived string:      \u001b[31m\"IESTP Jorge Basadre\u001b[39m\n\u001b[31mInicio\u001b[39m\n\u001b[31mProgramas de estudio\u001b[39m\n\u001b[31mNosotros\u001b[39m\n\u001b[31mContacto\u001b[39m\n\u001b[31mUbicación\u001b[39m\n\u001b[31mNoticias\u001b[39m\n\u001b[31mFormamos profesionales técnicos para Islay y el sur del Perú\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mConoce nuestros programas de estudio y da el primer paso hacia tu carrera.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mVer programas de estudio\u001b[39m\n\u001b[31mEscríbenos\u001b[39m\n\u001b[31mProgramas de estudio\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mCarreras técnicas pensadas para el mercado laboral de la región.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mAdministración de Plataformas y Servicios Web\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mAprende a instalar, administrar y mantener sitios web, servidores y servicios en línea.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mConocer el programa\u001b[39m\n\u001b[31mContabilidad\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mFormación en registro contable, tributación y gestión financiera para empresas y negocios.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mConocer el programa\u001b[39m\n\u001b[31mElectrónica Industrial\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mMantenimiento, automatización y control de equipos electrónicos e instalaciones industriales.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mConocer el programa\u001b[39m\n\u001b[31mEnfermería Técnica\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mFormación en cuidados básicos de salud, primeros auxilios y atención al paciente en centros de salud.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mConocer el programa\u001b[39m\n\u001b[31mMecatrónica\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mIntegra mecánica, electrónica y control para operar, mantener y automatizar maquinaria y procesos.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mConocer el programa\u001b[39m\n\u001b[31mNosotros\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mEl Instituto de Educación Superior Tecnológico Público Jorge Basadre es el alma máter de la educación superior en la provincia de Islay.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mCombinamos práctica, tecnología y trabajo con la comunidad para que cada estudiante salga preparado para trabajar.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31m43\u001b[39m\n\u001b[31maños de historia\u001b[39m\n\u001b[31m5\u001b[39m\n\u001b[31mprogramas de estudio\u001b[39m\n\u001b[31mMisión\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31m\u001b[7mEscribe aquí\u001b[27m la misión institucional.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mVisión\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mEscribe aquí la visión institucional.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mContacto\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mEscríbenos y te responderemos lo antes posible.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mTeléfono\u001b[39m\n\u001b[31m(054) 000 000\u001b[39m\n\u001b[31mCorreo\u001b[39m\n\u001b[31mcorreo@tuinstituto.edu.pe\u001b[39m\n\u001b[31mHorario de atención\u001b[39m\n\u001b[31mLunes a viernes, 8:00 a. m. a 5:00 p. m.\u001b[39m\n\u001b[31mEscribir por WhatsApp\u001b[39m\n\u001b[31mNombre\u001b[39m\n\u001b[31mTu correo\u001b[39m\n\u001b[31mMensaje\u001b[39m\n\u001b[31m Enviar mensaje\u001b[39m\n\u001b[31mUbicación\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mVisítanos en nuestra sede.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mDirección: escribe aquí la dirección exacta, Mollendo, Islay, Arequipa.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mNoticias\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mLo último que pasa en el instituto.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mFecha de la noticia\u001b[39m\n\u001b[31mCelebramos el 43 aniversario institucional\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mCelebramos un nuevo aniversario del Instituto Superior Jorge Basadre: Historia, vocación y futuro Cada aniversario es una oportunidad para detenernos a mirar el camino recorrido, valorar el esfuerzo de quienes construyeron los cimientos de nuestra institución y reafirmar el compromiso con las nuevas generaciones de profesionales. Hoy, toda la familia basadrina celebra con orgullo un año más de vida institucional al servicio de la educación superior tecnológica. Nuestros inicios y legado El Instituto Superior Jorge Basadre nació con una misión clara: brindar educación técnica y profesional de calidad, accesible y orientada a las verdaderas necesidades productivas y sociales de nuestra región. Inspirados en el ejemplo y el legado del ilustre historiador peruano Dr. Jorge Basadre Grohmann, nuestra casa de estudios adoptó desde sus primeros días valores fundamentales como la perseverancia, el rigor académico, la identidad y el compromiso con el desarrollo del país. Lo que comenzó como un proyecto educativo lleno de sueños y retos, hoy se ha consolidado como un referente de formación superior en la provincia [puedes añadir aquí: de Islay / Mollendo], viendo pasar por sus aulas a cientos de jóvenes que hoy destacan en el ámbito laboral y empresarial. Evolución e innovación académica A lo largo de estas décadas, el instituto ha sabido adaptarse a los cambios tecnológicos y a las exigencias del mercado moderno. Desde la modernización de nuestros laboratorios y talleres hasta la actualización constante de nuestras carreras profesionales —como Administración de Plataformas y Servicios Web y nuestras demás especialidades técnicas—, cada paso ha estado enfocado en preparar estudiantes competentes, creativos y listos para liderar la transformación digital y productiva. Más que una institución, una comunidad La verdadera historia del Instituto Jorge Basadre no se mide solo en años o infraestructura, sino en su gente: Nuestros docentes, que comparten no solo conocimientos, sino experiencia y vocación de servicio. El personal administrativo y directivo, cuyo trabajo diario sostiene el crecimiento institucional. Nuestros estudiantes y egresados, quienes con su talento, proyectos y esfuerzo llevan en alto el nombre de nuestra institución en cada espacio donde se desenvuelven. Mirando hacia el futuro En este nuevo aniversario, celebramos nuestro pasado con gratitud y miramos el futuro con entusiasmo. Seguimos apostando por la innovación, la práctica profesional y la formación integral de ciudadanos capaces de transformar su entorno. ¡Feliz aniversario, querido Instituto Superior Jorge Basadre! Que sigan los éxitos, el aprendizaje y el orgullo de ser basadrinos..\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mFecha de la noticia\u001b[39m\n\u001b[31mReinado de la institucion\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mComo parte de las actividades centrales por el aniversario del Instituto Superior Jorge Basadre, estudiantes, docentes y personal administrativo se reunieron para disfrutar de una de las jornadas más esperadas del calendario festivo: el certamen de Miss y Mister Basadrino 2026. Representantes de los distintos programas de estudio y ciclos académicos subieron a la pasarela demostrando no solo porte y carisma, sino también identidad institucional, talento artístico y compromiso con su formación profesional. Durante la gala, las candidatas y los candidatos realizaron presentaciones en traje típico, traje casual y traje de gala, además de responder la ronda de preguntas frente al jurado calificador. Las barras de cada especialidad pusieron el marco musical y el entusiasmo durante toda la jornada, reflejando el compañerismo y la unión que caracterizan a nuestra casa de estudios. Tras una reñida deliberación del jurado, se coronó como nuevos soberanos de nuestra institución a: Miss Jorge Basadre 2026: [Nombre de la estudiante y carrera] Mister Jorge Basadre 2026: [Nombre del estudiante y carrera] Miss Simpatía / Talento: [Opcional: Nombre de la estudiante] La dirección del instituto y la comisión organizadora felicitaron a todos los participantes por su dedicación y espíritu deportivo, destacando que estos espacios fortalecen la integración estudiantil y el orgullo de pertenecer a la familia basadrina.\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mFecha de la noticia\u001b[39m\n\u001b[31mFuturo Licenciamiento de la institucion\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31mEl Instituto Superior Jorge Basadre continúa trabajando de manera sostenida y planificada en uno de sus objetivos institucionales más importantes: alcanzar el licenciamiento institucional, un hito que garantizará estándares superiores de calidad educativa para nuestros actuales y futuros estudiantes. Como parte de esta hoja de ruta, la gestión directiva, junto a la plana docente y el equipo administrativo, viene impulsando acciones clave orientadas al cumplimiento de las Condiciones Básicas de Calidad (CBC) establecidas por el Ministerio de Educación. Entre los principales ejes de trabajo destacan: Modernización académica y curricular: Actualización permanente de los planes de estudio para responder a las demandas reales del mercado laboral y la transformación digital. Equipamiento e infraestructura: Implementación y mejora de laboratorios, aulas y espacios tecnológicos que potencian la formación práctica en cada programa de estudios. Fortalecimiento docente y gestión institucional: Capacitación continua de nuestros profesionales y optimización de los procesos académicos y administrativos en beneficio del estudiante. El camino hacia el licenciamiento no solo representa un requisito normativo, sino la consolidación de nuestro compromiso con el desarrollo profesional de los jóvenes de nuestra provincia y región, asegurando títulos técnicos respaldados por una formación sólida, moderna y competitiva. Desde el Instituto Superior Jorge Basadre agradecemos el esfuerzo conjunto de docentes, estudiantes, egresados y aliados estratégicos que forman parte de este proceso de mejora continua. ¡Seguimos avanzando juntos hacia una educación tecnológica de primer nivel!\u001b[39m\n\u001b[31m\u001b[39m\n\u001b[31m© 2026 IESTP Jorge Basadre. Todos los derechos reservados.\"\u001b[39m\n\n \u001b[90m 45 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 46 |\u001b[39m     \u001b[36mconst\u001b[39m texto \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'body'\u001b[39m)\u001b[33m.\u001b[39minnerText()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 47 |\u001b[39m     expect(texto)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoMatch(\u001b[35m/Escribe aquí|Fecha de la noticia|tuinstituto|\\(054\\) 000 000|\\[puedes añadir|\\[Nombre/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 48 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 49 |\u001b[39m\n \u001b[90m 50 |\u001b[39m   test(\u001b[32m'E2E-10 el menu movil se abre y permite navegar'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ browser }) \u001b[33m=>\u001b[39m {\n\u001b[2m    at C:\\Users\\LENOVO\\Documents\\calidad-web\\tests\\sitio.spec.js:47:23\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T20:35:38.285Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\LENOVO\\Documents\\calidad-web\\test-results\\sitio-Sitio-One-Page-IESTP-0b8a2-tos-de-relleno-en-la-pagina\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\LENOVO\\Documents\\calidad-web\\test-results\\sitio-Sitio-One-Page-IESTP-0b8a2-tos-de-relleno-en-la-pagina\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\LENOVO\\Documents\\calidad-web\\test-results\\sitio-Sitio-One-Page-IESTP-0b8a2-tos-de-relleno-en-la-pagina\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\LENOVO\\Documents\\calidad-web\\tests\\sitio.spec.js",
+                        "column": 23,
+                        "line": 47
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "24dfe47999947ae3867e-a20545f0192b636f6ebb",
+              "file": "sitio.spec.js",
+              "line": 44,
+              "column": 3
+            },
+            {
+              "title": "E2E-10 el menu movil se abre y permite navegar",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7361,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T20:35:47.587Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\LENOVO\\Documents\\calidad-web\\test-results\\sitio-Sitio-One-Page-IESTP-80fae-l-se-abre-y-permite-navegar\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\LENOVO\\Documents\\calidad-web\\test-results\\sitio-Sitio-One-Page-IESTP-80fae-l-se-abre-y-permite-navegar\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "24dfe47999947ae3867e-6dcf255b198b9aebcadf",
+              "file": "sitio.spec.js",
+              "line": 50,
+              "column": 3
+            },
+            {
+              "title": "E2E-11 acceso al panel de administracion (login)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Definir WP_USER y WP_PASS como variables de entorno",
+                      "location": {
+                        "file": "C:\\Users\\LENOVO\\Documents\\calidad-web\\tests\\sitio.spec.js",
+                        "line": 61,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 163,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T20:35:55.576Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Definir WP_USER y WP_PASS como variables de entorno",
+                          "location": {
+                            "file": "C:\\Users\\LENOVO\\Documents\\calidad-web\\tests\\sitio.spec.js",
+                            "line": 61,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\LENOVO\\Documents\\calidad-web\\test-results\\sitio-Sitio-One-Page-IESTP-2a4b3-el-de-administracion-login-\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\LENOVO\\Documents\\calidad-web\\test-results\\sitio-Sitio-One-Page-IESTP-2a4b3-el-de-administracion-login-\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "24dfe47999947ae3867e-d14658929adb4979f8cb",
+              "file": "sitio.spec.js",
+              "line": 60,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-08T20:34:14.619Z",
+    "duration": 101276.807,
+    "expected": 9,
+    "skipped": 1,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}
